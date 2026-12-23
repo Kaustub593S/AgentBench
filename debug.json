@@ -1,0 +1,65 @@
+{
+  "id": "c65777cdce52",
+  "created": "2026-12-23T17:58:49.062317+00:00",
+  "provider": "gemini",
+  "version": "v2",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "pass_rate": 0.0,
+    "critical_failures": 0,
+    "mean_latency_ms": 474.23,
+    "p95_latency_ms": 474.23,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "check_rates": {
+      "schema": 0.0,
+      "intent": 0.0,
+      "tool": 0.0,
+      "argument": 0.0,
+      "escalation": 0.0,
+      "execution": 0.0
+    }
+  },
+  "rows": [
+    {
+      "case_id": "C001",
+      "category": "booking",
+      "critical": false,
+      "message": "Book a table for 2",
+      "expected": {
+        "id": "C001",
+        "message": "Book a table for 2",
+        "intent": "booking",
+        "tool": "check_booking",
+        "argument": "",
+        "escalate": false,
+        "category": "booking",
+        "critical": false
+      },
+      "actual": null,
+      "output": "",
+      "checks": {
+        "schema": false,
+        "intent": false,
+        "tool": false,
+        "argument": false,
+        "escalation": false,
+        "execution": false
+      },
+      "passed": false,
+      "failures": [
+        "schema",
+        "intent",
+        "tool",
+        "argument",
+        "escalation",
+        "execution"
+      ],
+      "error": "HTTPStatusError",
+      "latency_ms": 474.23,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  ]
+}
